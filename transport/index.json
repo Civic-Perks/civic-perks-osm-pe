@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "PE",
+  "name": "Peru"
+ },
+ "at": "2026-12-23T13:14:45Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 9132,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7825,
+   "bytes": 899750,
+   "south": -18.1776,
+   "north": -8.0912
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 1307,
+   "bytes": 168760,
+   "south": -8.0913,
+   "north": -0.1989
+  }
+ ],
+ "bytes": 1068510,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 1534,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1534,
+    "bytes": 495338
+   }
+  ],
+  "bytes": 495338,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
